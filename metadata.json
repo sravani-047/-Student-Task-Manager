@@ -1,0 +1,6 @@
+{
+  "name": "Student Task Manager",
+  "description": "A full-stack MERN student productivity platform to organize assignments, manage subjects, track deadlines, plan daily study schedules, and monitor academic progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
